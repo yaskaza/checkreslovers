@@ -94,7 +94,6 @@ pass: dnscry.pt-amsterdam03-ipv4
 pass: dnscry.pt-ashburn-ipv4
 pass: dnscry.pt-atlanta-ipv4
 pass: dnscry.pt-auckland-ipv4
-pass: dnscry.pt-bengaluru-ipv4
 pass: dnscry.pt-bratislava-ipv4
 pass: dnscry.pt-bremen-ipv4
 pass: dnscry.pt-bucharest-ipv4
@@ -117,7 +116,6 @@ pass: dnscry.pt-doh-amsterdam03-ipv4
 pass: dnscry.pt-doh-ashburn-ipv4
 pass: dnscry.pt-doh-atlanta-ipv4
 pass: dnscry.pt-doh-auckland-ipv4
-pass: dnscry.pt-doh-bengaluru-ipv4
 pass: dnscry.pt-doh-bratislava-ipv4
 pass: dnscry.pt-doh-bremen-ipv4
 pass: dnscry.pt-doh-bucharest-ipv4
@@ -199,7 +197,6 @@ pass: dnscry.pt-doh-seoul02-ipv4
 pass: dnscry.pt-doh-singapore-ipv4
 pass: dnscry.pt-doh-singapore02-ipv4
 pass: dnscry.pt-doh-sofia-ipv4
-pass: dnscry.pt-doh-spokane-ipv4
 pass: dnscry.pt-doh-stockholm-ipv4
 pass: dnscry.pt-doh-stockholm02-ipv4
 pass: dnscry.pt-doh-sydney02-ipv4
@@ -283,7 +280,6 @@ pass: dnscry.pt-seoul02-ipv4
 pass: dnscry.pt-singapore-ipv4
 pass: dnscry.pt-singapore02-ipv4
 pass: dnscry.pt-sofia-ipv4
-pass: dnscry.pt-spokane-ipv4
 pass: dnscry.pt-stockholm-ipv4
 pass: dnscry.pt-stockholm02-ipv4
 pass: dnscry.pt-sydney02-ipv4
@@ -314,6 +310,7 @@ pass: dnsforge.de-nofilter
 pass: dnshome-de
 pass: dnslow.me
 pass: dnspod
+pass: dnspod (1 retry)
 pass: doh-cleanbrowsing-adult
 pass: doh-cleanbrowsing-family
 pass: doh-cleanbrowsing-security
@@ -327,15 +324,21 @@ pass: doh.tiarap.org
 pass: dorriere-fr
 pass: dremaxx
 pass: dremaxx-family
-pass: ekinao-doh-ipv4
 pass: fdn
 pass: google
 pass: he
+pass: hostuxdns
+pass: hostuxdns-ads
+pass: hostuxdns-family
+pass: hostuxdns-strict
 pass: iadns
 pass: ibksturm
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: la-contre-voie
+pass: ledns-de
+pass: ledns-fr
+pass: ledns-pl
 pass: libredns
 pass: libredns-noads
 pass: moklav-dns
@@ -367,6 +370,7 @@ pass: quad9-doh-ip4-port443-nofilter-ecs-pri
 pass: quad9-doh-ip4-port443-nofilter-pri
 pass: restena-doh-ipv4
 pass: rethinkdns-doh
+pass: rethinkdns-doh (2 retries)
 pass: safesurfer-doh
 pass: safesurfer-doh-secondary-ipv4
 pass: saldns01-conoha-ipv4
@@ -384,3 +388,6 @@ pass: yandex
 pass: yandex-ipv6
 pass: yandex-safe
 pass: yandex-safe-ipv6
+pass: yunzheng
+pass: yunzheng-dns64
+pass: yunzheng-filtered
