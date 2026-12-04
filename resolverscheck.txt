@@ -11,7 +11,6 @@ pass: adguard-dns-unfiltered-doh
 pass: alidns-doh
 pass: alidns-doh-ipv6
 pass: artikel10-doh-ipv4
-pass: beatquantum
 pass: blahdns-de-doh
 pass: bortzmeyer
 pass: cira-family
@@ -140,7 +139,6 @@ pass: dnscry.pt-doh-frankfurt-ipv4
 pass: dnscry.pt-doh-frankfurt02-ipv4
 pass: dnscry.pt-doh-fremont02-ipv4
 pass: dnscry.pt-doh-grandrapids-ipv4
-pass: dnscry.pt-doh-hafnarfjordur-ipv4
 pass: dnscry.pt-doh-halifax-ipv4
 pass: dnscry.pt-doh-hanoi-ipv4
 pass: dnscry.pt-doh-helsinki-ipv4
@@ -225,7 +223,6 @@ pass: dnscry.pt-frankfurt-ipv4
 pass: dnscry.pt-frankfurt02-ipv4
 pass: dnscry.pt-fremont02-ipv4
 pass: dnscry.pt-grandrapids-ipv4
-pass: dnscry.pt-hafnarfjordur-ipv4
 pass: dnscry.pt-halifax-ipv4
 pass: dnscry.pt-hanoi-ipv4
 pass: dnscry.pt-helsinki-ipv4
@@ -310,7 +307,7 @@ pass: dnsforge.de-nofilter
 pass: dnshome-de
 pass: dnslow.me
 pass: dnspod
-pass: dnspod (1 retry)
+pass: dnspod (2 retries)
 pass: doh-cleanbrowsing-adult
 pass: doh-cleanbrowsing-family
 pass: doh-cleanbrowsing-security
@@ -370,7 +367,6 @@ pass: quad9-doh-ip4-port443-nofilter-ecs-pri
 pass: quad9-doh-ip4-port443-nofilter-pri
 pass: restena-doh-ipv4
 pass: rethinkdns-doh
-pass: rethinkdns-doh (2 retries)
 pass: safesurfer-doh
 pass: safesurfer-doh-secondary-ipv4
 pass: saldns01-conoha-ipv4
