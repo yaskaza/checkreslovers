@@ -329,7 +329,6 @@ pass: hostuxdns-ads
 pass: hostuxdns-family
 pass: hostuxdns-strict
 pass: iadns
-pass: ibksturm
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: la-contre-voie
@@ -383,6 +382,3 @@ pass: yandex
 pass: yandex-ipv6
 pass: yandex-safe
 pass: yandex-safe-ipv6
-pass: yunzheng
-pass: yunzheng-dns64
-pass: yunzheng-filtered
