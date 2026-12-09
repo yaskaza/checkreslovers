@@ -229,7 +229,7 @@ pass: dnscry.pt-hanoi-ipv4
 pass: dnscry.pt-helsinki-ipv4
 pass: dnscry.pt-hongkong-ipv4
 pass: dnscry.pt-hongkong02-ipv4
-pass: dnscry.pt-hongkong03-ipv4
+pass: dnscry.pt-hongkong03-ipv4 (1 retry)
 pass: dnscry.pt-houston-ipv4
 pass: dnscry.pt-hudiksvall-ipv4
 pass: dnscry.pt-ikeja-ipv4
@@ -329,7 +329,7 @@ pass: hostuxdns-ads
 pass: hostuxdns-family
 pass: hostuxdns-strict
 pass: iadns
-pass: ibksturm (1 retry)
+pass: ibksturm
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: la-contre-voie
