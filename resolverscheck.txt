@@ -383,3 +383,6 @@ pass: yandex
 pass: yandex-ipv6
 pass: yandex-safe
 pass: yandex-safe-ipv6
+pass: yunzheng
+pass: yunzheng-dns64
+pass: yunzheng-filtered
