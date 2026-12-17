@@ -106,7 +106,7 @@ pass: dnscry.pt-copenhagen-ipv4
 pass: dnscry.pt-coventry-ipv4
 pass: dnscry.pt-dallas-ipv4
 pass: dnscry.pt-denver-ipv4
-pass: dnscry.pt-detroit-ipv4
+pass: dnscry.pt-detroit-ipv4 (1 retry)
 pass: dnscry.pt-dhaka-ipv4
 pass: dnscry.pt-doh-allendale-ipv4
 pass: dnscry.pt-doh-allentown-ipv4
@@ -198,6 +198,7 @@ pass: dnscry.pt-doh-sofia-ipv4
 pass: dnscry.pt-doh-stockholm-ipv4
 pass: dnscry.pt-doh-stockholm02-ipv4
 pass: dnscry.pt-doh-sydney02-ipv4
+pass: dnscry.pt-doh-taipeh-ipv4
 pass: dnscry.pt-doh-tallinn-ipv4
 pass: dnscry.pt-doh-tampa-ipv4
 pass: dnscry.pt-doh-timisoara-ipv4
@@ -279,6 +280,7 @@ pass: dnscry.pt-sofia-ipv4
 pass: dnscry.pt-stockholm-ipv4
 pass: dnscry.pt-stockholm02-ipv4
 pass: dnscry.pt-sydney02-ipv4
+pass: dnscry.pt-taipeh-ipv4
 pass: dnscry.pt-tallinn-ipv4
 pass: dnscry.pt-tampa-ipv4
 pass: dnscry.pt-timisoara-ipv4
@@ -306,6 +308,7 @@ pass: dnsforge.de-nofilter
 pass: dnshome-de
 pass: dnslow.me
 pass: dnspod
+pass: dnspod (2 retries)
 pass: doh-cleanbrowsing-adult
 pass: doh-cleanbrowsing-family
 pass: doh-cleanbrowsing-security
@@ -327,7 +330,7 @@ pass: hostuxdns-ads
 pass: hostuxdns-family
 pass: hostuxdns-strict
 pass: iadns
-pass: ibksturm (3 retries)
+pass: ibksturm
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: la-contre-voie
