@@ -106,7 +106,7 @@ pass: dnscry.pt-copenhagen-ipv4
 pass: dnscry.pt-coventry-ipv4
 pass: dnscry.pt-dallas-ipv4
 pass: dnscry.pt-denver-ipv4
-pass: dnscry.pt-detroit-ipv4 (1 retry)
+pass: dnscry.pt-detroit-ipv4
 pass: dnscry.pt-dhaka-ipv4
 pass: dnscry.pt-doh-allendale-ipv4
 pass: dnscry.pt-doh-allentown-ipv4
@@ -308,7 +308,6 @@ pass: dnsforge.de-nofilter
 pass: dnshome-de
 pass: dnslow.me
 pass: dnspod
-pass: dnspod (2 retries)
 pass: doh-cleanbrowsing-adult
 pass: doh-cleanbrowsing-family
 pass: doh-cleanbrowsing-security
@@ -330,7 +329,7 @@ pass: hostuxdns-ads
 pass: hostuxdns-family
 pass: hostuxdns-strict
 pass: iadns
-pass: ibksturm
+pass: ibksturm (1 retry)
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: la-contre-voie
@@ -339,6 +338,7 @@ pass: ledns-fr
 pass: ledns-pl
 pass: libredns
 pass: libredns-noads
+pass: moklav-dns
 pass: nextdns
 pass: nextdns-ultralow
 pass: nic.cz
