@@ -9,6 +9,7 @@ pass: adguard-dns-family-doh
 pass: adguard-dns-unfiltered
 pass: adguard-dns-unfiltered-doh
 pass: alidns-doh
+pass: alidns-doh (2 retries)
 pass: alidns-doh-ipv6
 pass: artikel10-doh-ipv4
 pass: beatquantum
@@ -329,7 +330,7 @@ pass: hostuxdns-ads
 pass: hostuxdns-family
 pass: hostuxdns-strict
 pass: iadns
-pass: ibksturm (1 retry)
+pass: ibksturm
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: la-contre-voie
