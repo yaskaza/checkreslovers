@@ -327,7 +327,7 @@ pass: hostuxdns-ads
 pass: hostuxdns-family
 pass: hostuxdns-strict
 pass: iadns
-pass: ibksturm
+pass: ibksturm (1 retry)
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: la-contre-voie
