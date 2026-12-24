@@ -195,7 +195,6 @@ pass: dnscry.pt-doh-singapore-ipv4
 pass: dnscry.pt-doh-singapore02-ipv4
 pass: dnscry.pt-doh-sofia-ipv4
 pass: dnscry.pt-doh-stockholm-ipv4
-pass: dnscry.pt-doh-stockholm02-ipv4
 pass: dnscry.pt-doh-sydney02-ipv4
 pass: dnscry.pt-doh-taipeh-ipv4
 pass: dnscry.pt-doh-tallinn-ipv4
@@ -276,7 +275,6 @@ pass: dnscry.pt-singapore-ipv4
 pass: dnscry.pt-singapore02-ipv4
 pass: dnscry.pt-sofia-ipv4
 pass: dnscry.pt-stockholm-ipv4
-pass: dnscry.pt-stockholm02-ipv4
 pass: dnscry.pt-sydney02-ipv4
 pass: dnscry.pt-taipeh-ipv4
 pass: dnscry.pt-tallinn-ipv4
@@ -303,7 +301,6 @@ pass: dnsforfamily-doh-no-safe-search
 pass: dnsforfamily-no-safe-search
 pass: dnsforge.de
 pass: dnsforge.de-nofilter
-pass: dnshome-de
 pass: dnslow.me
 pass: dnspod
 pass: doh-cleanbrowsing-adult
@@ -327,7 +324,7 @@ pass: hostuxdns-ads
 pass: hostuxdns-family
 pass: hostuxdns-strict
 pass: iadns
-pass: ibksturm (2 retries)
+pass: ibksturm (1 retry)
 pass: iij
 pass: ksol.io-ns2-dnscrypt-ipv4
 pass: la-contre-voie
