@@ -11,6 +11,7 @@ pass: adguard-dns-unfiltered-doh
 pass: alidns-doh
 pass: alidns-doh-ipv6
 pass: artikel10-doh-ipv4
+pass: beatquantum
 pass: blahdns-de-doh
 pass: bortzmeyer
 pass: cira-family
@@ -300,6 +301,7 @@ pass: dnsforge.de-nofilter
 pass: dnshome-de
 pass: dnslow.me
 pass: dnspod
+pass: dnspod (3 retries)
 pass: doh-cleanbrowsing-adult
 pass: doh-cleanbrowsing-family
 pass: doh-cleanbrowsing-security
